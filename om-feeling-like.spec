@@ -11,6 +11,7 @@ BuildRequires: cmake(Qt5Widgets)
 # Only for the cmake_kde5 rpm macro
 BuildRequires: cmake(ECM)
 BuildRequires: extra-cmake-modules-plasma5
+BuildRequires: cmake(Qt5LinguistTools)
 Requires: qt5-qttools-qtdbus
 Requires: distro-plasma-config
 
